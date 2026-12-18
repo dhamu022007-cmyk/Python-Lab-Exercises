@@ -1,0 +1,13 @@
+import set_module as s
+n=input("Enter the elements of set1: ").split()
+set1=set(n)
+m=input("Enter the elements of set2: ").split()
+set2=set(m)
+union=s.set_union(set1,set2)
+intersection=s.set_intersection(set1,set2)
+difference=s.set_difference(set1,set2)
+symmetric_difference=s.set_symmetric_difference(set1,set2)
+print(union)
+print(intersection)
+print(difference)
+print(symmetric_difference)
