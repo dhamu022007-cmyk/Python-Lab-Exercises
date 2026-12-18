@@ -1,6 +1,6 @@
 # Python Lab Exercises
 
-Python programs from my Semester 3 CSE lab. Each program is in its own file, grouped by exercise.
+Python programs from my Semester 2 CSE lab. Each program is in its own file, grouped by exercise.
 
 ## Contents
 | Folder | Topics |
